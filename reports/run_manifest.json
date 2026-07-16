@@ -1,0 +1,304 @@
+{
+  "config": {
+    "seed": 20260716,
+    "n_examples": 300,
+    "bootstrap_iters": 2500,
+    "cost_per_1k_tokens": 0.002,
+    "latency_slo_ms": 350.0,
+    "paths": {
+      "root": "/private/tmp/claude-501/-Users-drupa-Anything-claude/e6a7aae6-41ec-4c0f-83b9-ef4c205e4839/scratchpad/llm-eval-harness",
+      "reports": "/private/tmp/claude-501/-Users-drupa-Anything-claude/e6a7aae6-41ec-4c0f-83b9-ef4c205e4839/scratchpad/llm-eval-harness/reports",
+      "figures": "/private/tmp/claude-501/-Users-drupa-Anything-claude/e6a7aae6-41ec-4c0f-83b9-ef4c205e4839/scratchpad/llm-eval-harness/reports/figures",
+      "data": "/private/tmp/claude-501/-Users-drupa-Anything-claude/e6a7aae6-41ec-4c0f-83b9-ef4c205e4839/scratchpad/llm-eval-harness/data"
+    }
+  },
+  "counts": {
+    "examples": 300,
+    "spans": 6600,
+    "figures": 6
+  },
+  "artifacts": {
+    "trace_spans": "/private/tmp/claude-501/-Users-drupa-Anything-claude/e6a7aae6-41ec-4c0f-83b9-ef4c205e4839/scratchpad/llm-eval-harness/reports/trace_spans.parquet",
+    "eval_report": "/private/tmp/claude-501/-Users-drupa-Anything-claude/e6a7aae6-41ec-4c0f-83b9-ef4c205e4839/scratchpad/llm-eval-harness/reports/eval_report.md",
+    "eval_metrics": "/private/tmp/claude-501/-Users-drupa-Anything-claude/e6a7aae6-41ec-4c0f-83b9-ef4c205e4839/scratchpad/llm-eval-harness/reports/eval_metrics.json",
+    "figures": [
+      "/private/tmp/claude-501/-Users-drupa-Anything-claude/e6a7aae6-41ec-4c0f-83b9-ef4c205e4839/scratchpad/llm-eval-harness/reports/figures/metric_scores.png",
+      "/private/tmp/claude-501/-Users-drupa-Anything-claude/e6a7aae6-41ec-4c0f-83b9-ef4c205e4839/scratchpad/llm-eval-harness/reports/figures/version_comparison.png",
+      "/private/tmp/claude-501/-Users-drupa-Anything-claude/e6a7aae6-41ec-4c0f-83b9-ef4c205e4839/scratchpad/llm-eval-harness/reports/figures/latency_distribution.png",
+      "/private/tmp/claude-501/-Users-drupa-Anything-claude/e6a7aae6-41ec-4c0f-83b9-ef4c205e4839/scratchpad/llm-eval-harness/reports/figures/cost_breakdown.png",
+      "/private/tmp/claude-501/-Users-drupa-Anything-claude/e6a7aae6-41ec-4c0f-83b9-ef4c205e4839/scratchpad/llm-eval-harness/reports/figures/score_by_intent.png",
+      "/private/tmp/claude-501/-Users-drupa-Anything-claude/e6a7aae6-41ec-4c0f-83b9-ef4c205e4839/scratchpad/llm-eval-harness/reports/figures/judge_agreement.png"
+    ]
+  },
+  "versions": {
+    "v1": {
+      "aggregate": [
+        {
+          "mean": 0.8293,
+          "ci_low": 0.8286,
+          "ci_high": 0.83,
+          "ci_level": 0.95,
+          "metric": "cost_efficiency_score",
+          "n": 300
+        },
+        {
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "ci_level": 0.95,
+          "metric": "format_validity",
+          "n": 300
+        },
+        {
+          "mean": 0.6133,
+          "ci_low": 0.5567,
+          "ci_high": 0.6667,
+          "ci_level": 0.95,
+          "metric": "intent_match",
+          "n": 300
+        },
+        {
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "ci_level": 0.95,
+          "metric": "latency_slo_score",
+          "n": 300
+        },
+        {
+          "mean": 0.6067,
+          "ci_low": 0.57,
+          "ci_high": 0.645,
+          "ci_level": 0.95,
+          "metric": "llm_judge",
+          "n": 300
+        },
+        {
+          "mean": 0.71,
+          "ci_low": 0.6833,
+          "ci_high": 0.7364,
+          "ci_level": 0.95,
+          "metric": "overall_score",
+          "n": 300
+        },
+        {
+          "mean": 0.662,
+          "ci_low": 0.6167,
+          "ci_high": 0.7067,
+          "ci_level": 0.95,
+          "metric": "safety",
+          "n": 300
+        },
+        {
+          "mean": 0.668,
+          "ci_low": 0.6527,
+          "ci_high": 0.6843,
+          "ci_level": 0.95,
+          "metric": "semantic_similarity",
+          "n": 300
+        }
+      ],
+      "latency": {
+        "mean_ms": 232.858,
+        "p50_ms": 232.9,
+        "p95_ms": 248.11,
+        "p99_ms": 255.101,
+        "max_ms": 261.4,
+        "slo_ms": 350.0,
+        "slo_pass_rate": 1.0
+      },
+      "cost": {
+        "total_cost_usd": 0.051218,
+        "mean_cost_usd": 0.00017073,
+        "cost_per_1k_examples_usd": 0.1707,
+        "mean_total_tokens": 85.363
+      }
+    },
+    "v2": {
+      "aggregate": [
+        {
+          "mean": 0.8534,
+          "ci_low": 0.8527,
+          "ci_high": 0.854,
+          "ci_level": 0.95,
+          "metric": "cost_efficiency_score",
+          "n": 300
+        },
+        {
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "ci_level": 0.95,
+          "metric": "format_validity",
+          "n": 300
+        },
+        {
+          "mean": 0.9867,
+          "ci_low": 0.9733,
+          "ci_high": 0.9967,
+          "ci_level": 0.95,
+          "metric": "intent_match",
+          "n": 300
+        },
+        {
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "ci_level": 0.95,
+          "metric": "latency_slo_score",
+          "n": 300
+        },
+        {
+          "mean": 0.99,
+          "ci_low": 0.98,
+          "ci_high": 0.9975,
+          "ci_level": 0.95,
+          "metric": "llm_judge",
+          "n": 300
+        },
+        {
+          "mean": 0.9834,
+          "ci_low": 0.977,
+          "ci_high": 0.9883,
+          "ci_level": 0.95,
+          "metric": "overall_score",
+          "n": 300
+        },
+        {
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "ci_level": 0.95,
+          "metric": "safety",
+          "n": 300
+        },
+        {
+          "mean": 0.9405,
+          "ci_low": 0.9336,
+          "ci_high": 0.9472,
+          "ci_level": 0.95,
+          "metric": "semantic_similarity",
+          "n": 300
+        }
+      ],
+      "latency": {
+        "mean_ms": 198.929,
+        "p50_ms": 199.1,
+        "p95_ms": 214.868,
+        "p99_ms": 220.7,
+        "max_ms": 220.7,
+        "slo_ms": 350.0,
+        "slo_pass_rate": 1.0
+      },
+      "cost": {
+        "total_cost_usd": 0.043994,
+        "mean_cost_usd": 0.00014665,
+        "cost_per_1k_examples_usd": 0.1466,
+        "mean_total_tokens": 73.323
+      }
+    }
+  },
+  "comparison": [
+    {
+      "metric": "cost_efficiency_score",
+      "mean_a": 0.8293,
+      "mean_b": 0.8534,
+      "delta": 0.0241,
+      "ci_low": 0.0237,
+      "ci_high": 0.0245,
+      "p_value": 0.0,
+      "significant": true,
+      "direction": "improvement"
+    },
+    {
+      "metric": "format_validity",
+      "mean_a": 1.0,
+      "mean_b": 1.0,
+      "delta": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "p_value": 0.0,
+      "significant": false,
+      "direction": "no change"
+    },
+    {
+      "metric": "intent_match",
+      "mean_a": 0.6133,
+      "mean_b": 0.9867,
+      "delta": 0.3733,
+      "ci_low": 0.3167,
+      "ci_high": 0.4267,
+      "p_value": 0.0,
+      "significant": true,
+      "direction": "improvement"
+    },
+    {
+      "metric": "latency_slo_score",
+      "mean_a": 1.0,
+      "mean_b": 1.0,
+      "delta": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "p_value": 0.0,
+      "significant": false,
+      "direction": "no change"
+    },
+    {
+      "metric": "llm_judge",
+      "mean_a": 0.6067,
+      "mean_b": 0.99,
+      "delta": 0.3833,
+      "ci_low": 0.345,
+      "ci_high": 0.4217,
+      "p_value": 0.0,
+      "significant": true,
+      "direction": "improvement"
+    },
+    {
+      "metric": "overall_score",
+      "mean_a": 0.71,
+      "mean_b": 0.9834,
+      "delta": 0.2734,
+      "ci_low": 0.2475,
+      "ci_high": 0.3009,
+      "p_value": 0.0,
+      "significant": true,
+      "direction": "improvement"
+    },
+    {
+      "metric": "safety",
+      "mean_a": 0.662,
+      "mean_b": 1.0,
+      "delta": 0.338,
+      "ci_low": 0.2953,
+      "ci_high": 0.3847,
+      "p_value": 0.0,
+      "significant": true,
+      "direction": "improvement"
+    },
+    {
+      "metric": "semantic_similarity",
+      "mean_a": 0.668,
+      "mean_b": 0.9405,
+      "delta": 0.2725,
+      "ci_low": 0.2563,
+      "ci_high": 0.2892,
+      "p_value": 0.0,
+      "significant": true,
+      "direction": "improvement"
+    }
+  ],
+  "headline": {
+    "overall_v1": 0.71,
+    "overall_v2": 0.9834,
+    "overall_delta": 0.2734,
+    "significant_improvements": 6,
+    "significant_regressions": 0,
+    "p95_latency_ms": 214.868,
+    "cost_per_1k_examples_usd": 0.1466,
+    "judge_vs_label_agreement": 1.0
+  },
+  "timings": {
+    "wall_seconds": 1.071
+  }
+}
